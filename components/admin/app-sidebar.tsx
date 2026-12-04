@@ -37,12 +37,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
           <SidebarGroupLabel>Manage</SidebarGroupLabel>
           <SidebarMenu>
             {nav.map((item) => (
-              <NavItem
-                key={item.title}
-                href={item.url}
-                icon={<item.icon />}
-                label={item.title}
-              />
+              <NavItem key={item.title} href={item.url} icon={<item.icon />} label={item.title} />
             ))}
           </SidebarMenu>
         </SidebarGroup>

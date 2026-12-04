@@ -9,10 +9,7 @@ export default function Home() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-surface/75 shadow-sm shadow-text-primary/5 backdrop-blur-xl">
       <div className="mx-auto flex h-15 w-full max-w-6xl items-center justify-between px-6">
-        <Link
-          href="/"
-          className="font-display text-lg font-bold tracking-[-0.06em]"
-        >
+        <Link href="/" className="font-display text-lg font-bold tracking-[-0.06em]">
           books<span className="text-accent">.et</span>
         </Link>
         <div className="flex items-center gap-4 sm:gap-6">
