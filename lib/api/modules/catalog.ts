@@ -37,6 +37,9 @@ export const catalogEndpoints = {
     query: paginationQuery.extend({ query: z.string().max(200).optional() }),
     output: paginated(bookCardSchema),
   },
+  "@get/api/books/featured": {
+    output: z.array(bookCardSchema),
+  },
   "@get/api/books/:id": {
     params: idParams,
     output: bookDetailSchema,
