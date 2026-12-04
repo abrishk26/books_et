@@ -74,6 +74,14 @@
 }
 
 @theme inline {
+  --color-brand: #0f5c3a; /* deep green: accents, buttons, footer block */
+  --color-sun: #e7b93e; /* yellow: highlight and the ".et" in the footer */
+  --color-cream: #f4efe0; /* text on the green footer */
+  --color-paper: #fafaf7; /* page background */
+  --color-ink: #14201a; /* body text */
+  --color-moss: #5c6b63; /* secondary text */
+  --color-hairline: #e3e6e0; /* borders and skeletons */
+  --color-sage: #eef1ec; /* soft surfaces: search box, hero panel, strip cards */
   --font-heading: var(--font-sans);
   --font-sans: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
