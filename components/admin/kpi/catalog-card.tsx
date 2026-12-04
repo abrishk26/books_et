@@ -14,7 +14,7 @@ export async function CatalogCard() {
   const { data, error } = await $fetch("@get/api/admin/stats/catalog");
 
   if (!data) {
-    console.error("catalog stats failed", error.message);
+    console.error("catalog stats failed", error?.error.message);
     return <KpiCardError title={TITLE} labels={["Total", "This month"]} />;
   }
 
