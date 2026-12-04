@@ -5,6 +5,6 @@ import { schema } from "./schema";
 export const $fetch = createFetch({
   baseURL: process.env.API_URL,
   schema,
-  errorSchema: apiErrorSchema,
+  defaultError: apiErrorSchema,
   catchAllError: true,
 });
